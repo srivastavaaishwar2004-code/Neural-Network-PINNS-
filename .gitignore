@@ -1,0 +1,19 @@
+# Python development files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local experiment outputs
+/output/
+/validation_metrics.csv
+*.asv
+
+# Local configuration and editors
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
